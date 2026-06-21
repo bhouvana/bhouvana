@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Bhuvana Vishwakarma 👋
+# Hi, I'm Bhouvana Vishwakarma 👋
 
 ### Building systems that simplify complexity.
 
