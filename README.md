@@ -158,23 +158,7 @@ The objective is simple:
 
 ---
 
-## `04 / ENGINEERING SIGNAL`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhouvana&bg_color=0d1117&color=8b949e&line=58a6ff&point=f0f6fc&area=true&area_color=1f6feb&hide_border=true&custom_title=SYSTEM%20ACTIVITY" width="100%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=bhouvana&show_icons=true&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=8b949e&icon_color=58a6ff&rank_icon=github" width="49%" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bhouvana&theme=transparent&hide_border=true&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=f0f6fc&sideLabels=8b949e&dates=6e7681" width="49%" />
-
-</div>
-
----
-
-## `05 / CURRENT VECTOR`
+## `04 / CURRENT VECTOR`
 
 <div align="center">
 
@@ -184,7 +168,7 @@ The objective is simple:
 
 ---
 
-## `06 / PRINCIPLES`
+## `05 / PRINCIPLES`
 
 ```diff
 + Understand before abstracting.
