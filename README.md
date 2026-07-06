@@ -1,590 +1,612 @@
-<!-- ============================================================
-     BHOUVANA // ENGINEERING INTELLIGENCE SYSTEM
-     GitHub Profile README
-     ============================================================ -->
-
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:000000,30:050b14,65:0d1b2a,100:1f6feb&text=BHOUVANA%20VISHWAKARMA&fontColor=ffffff&fontSize=46&animation=fadeIn&stroke=58a6ff&strokeWidth=1&desc=PRODUCT%20ENGINEERING%20%E2%80%A2%20PLATFORM%20SYSTEMS%20%E2%80%A2%20COMPUTATIONAL%20THINKING&descSize=15&descAlignY=66" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=650&color=58A6FF&center=true&vCenter=true&repeat=true&width=900&height=55&lines=%5BSYSTEM%5D+Engineering+Products+End-to-End;%5BPLATFORM%5D+Building+Developer+Infrastructure;%5BARCHITECTURE%5D+Designing+Systems+That+Remain+Understandable;%5BCOMPUTE%5D+Exploring+Simulations+%26+Computational+Models;%5BPRODUCT%5D+Turning+Complexity+Into+Intuitive+Experiences" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=bhouvana&label=SYSTEM+VISITORS&color=1f6feb&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/bhouvana?label=NETWORK&style=for-the-badge&color=238636&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/STATUS-BUILDING-8957e5?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/MODE-SYSTEMS%20THINKING-f78166?style=for-the-badge&labelColor=0d1117" />
+# Bhouvana Vishwakarma
+
+### Building systems that simplify complexity.
+
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=17&duration=3200&pause=1100&color=8B949E&center=true&vCenter=true&repeat=true&width=820&height=42&lines=Product+Engineering+%C2%B7+Full-Stack+Systems;Platform+Engineering+%C2%B7+Developer+Experience;Infrastructure+%C2%B7+Automation+%C2%B7+Observability;Systems+Thinking+%C2%B7+Computational+Engineering;Architecture+%C2%B7+Products+%C2%B7+Production" />
+
+<br/>
+
+`PRODUCT ENGINEERING`    `PLATFORM SYSTEMS`    `DEVOPS`    `SYSTEMS THINKING`
 
 <br/><br/>
 
-<code>ENGINEERING COMPLEXITY → INTUITIVE SYSTEMS</code>
-
 </div>
 
 ---
 
-<div align="center">
+## 01 / PROFILE
 
-## `// SYSTEM_IDENTITY`
+I work across the boundaries of **product engineering, software systems, infrastructure, and developer experience**.
 
-</div>
+My interest is not limited to a particular layer of the stack. I enjoy understanding how systems behave as a whole — from the interface a user touches to the services, data models, deployment workflows, and operational infrastructure behind it.
 
-```typescript
-interface Engineer {
-  identity: string;
-  operatingMode: string[];
-  builds: string[];
-  optimizesFor: string[];
-  philosophy: string;
-}
-
-const bhouvana: Engineer = {
-  identity: "Product Engineer × Platform Builder × Systems Thinker",
-
-  operatingMode: [
-    "understand deeply",
-    "architect deliberately",
-    "build end-to-end",
-    "automate repetition",
-    "observe behavior",
-    "simplify experience"
-  ],
-
-  builds: [
-    "full-stack products",
-    "developer platforms",
-    "AI-powered systems",
-    "automation workflows",
-    "data-driven applications",
-    "computational simulators"
-  ],
-
-  optimizesFor: [
-    "clarity",
-    "maintainability",
-    "developer velocity",
-    "reliability",
-    "human experience"
-  ],
-
-  philosophy: "Make complexity invisible."
-};
-```
-
-<div align="center">
-
-### I don't think in isolated features.
-
-### I think in **systems, interfaces, constraints, flows and outcomes.**
-
-</div>
-
-Software becomes interesting when the layers begin interacting:
+Over time, I have worked across multiple layers of software engineering:
 
 ```text
-USER NEED
-    │
-    ▼
-PRODUCT MODEL
-    │
-    ▼
-SYSTEM ARCHITECTURE
-    │
-    ├──────────────┬───────────────┬──────────────┐
-    ▼              ▼               ▼              ▼
- FRONTEND        BACKEND          DATA         SECURITY
-    │              │               │              │
-    └──────────────┴───────┬───────┴──────────────┘
-                           ▼
-                    PLATFORM LAYER
-                           │
-             ┌─────────────┼─────────────┐
-             ▼             ▼             ▼
-           CI/CD       CONTAINERS    AUTOMATION
-             │             │             │
-             └─────────────┼─────────────┘
-                           ▼
-                     PRODUCTION
-                           │
-             ┌─────────────┼─────────────┐
-             ▼             ▼             ▼
-       OBSERVABILITY   RELIABILITY    FEEDBACK
-             │             │             │
-             └─────────────┼─────────────┘
-                           ▼
-                    BETTER PRODUCT
-                           │
-                           └──────────► ITERATE
+Product Interfaces
+        ↓
+Frontend Systems
+        ↓
+Backend Services
+        ↓
+Data Architecture
+        ↓
+Infrastructure
+        ↓
+Deployment
+        ↓
+Observability
+        ↓
+Operational Feedback
 ```
+
+The problems I find most interesting usually involve:
+
+* reducing complexity without hiding important constraints
+* designing abstractions that improve how people work
+* connecting product decisions with engineering architecture
+* building systems that remain understandable as they evolve
+* automating repetitive operational workflows
+* improving developer productivity
+* translating difficult technical concepts into intuitive experiences
+* understanding how systems behave under real constraints
+
+> **The best systems do not merely handle complexity. They prevent complexity from becoming someone else's problem.**
 
 ---
 
+## 02 / OPERATING MODEL
+
+```text
+  PROBLEM
+     │
+     ▼
+  UNDERSTAND
+     │
+     ▼
+  MODEL
+     │
+     ▼
+  ARCHITECT
+     │
+     ├──────────────────────┐
+     ▼                      ▼
+  PRODUCT                SYSTEM
+     │                      │
+     ▼                      ▼
+  INTERFACE              SERVICES
+     │                      │
+     └──────────┬───────────┘
+                ▼
+              DATA
+                │
+                ▼
+           INFRASTRUCTURE
+                │
+                ▼
+            DEPLOYMENT
+                │
+                ▼
+          OBSERVABILITY
+                │
+                ▼
+             LEARN
+                │
+                └──────────────► ITERATE
+```
+
+I prefer to think about engineering as a continuous system rather than a sequence of disconnected responsibilities.
+
+A product decision can reshape an API.
+
+An API decision can reshape a data model.
+
+A data model can affect infrastructure.
+
+Infrastructure changes operational behaviour.
+
+Operational behaviour ultimately changes the user experience.
+
+---
+
+## 03 / ENGINEERING DOMAINS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Product Engineering
+
+End-to-end product ownership, requirements analysis, workflow design, system architecture, human-centred engineering, and developer experience.
+
+I care about the path from an ambiguous problem to a system that is useful, maintainable, and understandable.
+
+</td>
+<td width="50%" valign="top">
+
+### Full-Stack Systems
+
+Frontend architecture, backend services, API design, authentication, data modelling, state management, and performance.
+
+I enjoy working across boundaries rather than treating application layers as isolated concerns.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Platform & Infrastructure
+
+CI/CD, containerized workloads, orchestration, release workflows, environment management, automation, and production readiness.
+
+The objective is not infrastructure for its own sake. It is reducing friction between engineering intent and reliable execution.
+
+</td>
+<td width="50%" valign="top">
+
+### Data & Analytics Systems
+
+Data-driven applications, reporting systems, visualization, workflow automation, modelling, and decision-support systems.
+
+I am interested in systems that turn fragmented information into something people can reason about.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Systems Engineering
+
+System design, computational models, simulations, algorithms, distributed systems concepts, and performance engineering.
+
+I am particularly interested in how complex systems behave under constraints.
+
+</td>
+<td width="50%" valign="top">
+
+### Experience Engineering
+
+Responsive interfaces, interaction systems, information architecture, visual hierarchy, and complexity reduction.
+
+Sophisticated systems should not require sophisticated effort from every person who uses them.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 04 / ENGINEERING CONTROL PLANE
+
 <div align="center">
 
-## `// ENGINEERING_CONTROL_PLANE`
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp,react,vite,nodejs,express,mongodb,mysql,docker,kubernetes,jenkins,git,github,linux,grafana&perline=9&theme=dark" />
+<sub>LANGUAGES · APPLICATION SYSTEMS · DATA · INFRASTRUCTURE · DELIVERY · OBSERVABILITY · ENGINEERING TOOLING</sub>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=400&color=7D8590&center=true&vCenter=true&repeat=true&width=900&lines=JavaScript+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+C+%E2%80%A2+C%2B%2B;React+%E2%80%A2+Vite+%E2%80%A2+Node.js+%E2%80%A2+Express;MongoDB+%E2%80%A2+SQL+%E2%80%A2+Data+Modelling;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Jenkins+%E2%80%A2+CI%2FCD;Linux+%E2%80%A2+Git+%E2%80%A2+GitHub+%E2%80%A2+Grafana;Architecture+%E2%80%A2+Automation+%E2%80%A2+Observability+%E2%80%A2+DX" />
+### Languages & Runtime Foundations
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp,bash,powershell&perline=10&theme=dark" />
+
+<br/><br/>
+
+`JavaScript` · `TypeScript` · `Python` · `C` · `C++` · `SQL` · `Bash` · `PowerShell`
+
+<br/><br/>
+
+### Frontend & Interface Systems
+
+<img src="https://skillicons.dev/icons?i=react,vite,nextjs,html,css,tailwind,redux,bootstrap,materialui&perline=10&theme=dark" />
+
+<br/><br/>
+
+`React` · `Vite` · `Next.js` · `HTML5` · `CSS3` · `Tailwind CSS` · `Redux` · `Bootstrap` · `Material UI`
+
+<br/><br/>
+
+### Backend & Service Architecture
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,flask,npm,yarn&perline=10&theme=dark" />
+
+<br/><br/>
+
+`Node.js` · `Express.js` · `NestJS` · `FastAPI` · `Flask` · `REST APIs` · `Middleware` · `Authentication`
+
+<br/><br/>
+
+### Data & Persistence
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,sqlite&perline=10&theme=dark" />
+
+<br/><br/>
+
+`MongoDB` · `MySQL` · `PostgreSQL` · `Redis` · `SQLite` · `Schema Modelling` · `Query Design` · `Data Architecture`
+
+<br/><br/>
+
+### Platform, Containers & Orchestration
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,ubuntu,nginx&perline=10&theme=dark" />
+
+<br/><br/>
+
+`Docker` · `Kubernetes` · `Linux` · `Ubuntu` · `Nginx` · `Containerized Workloads` · `Environment Management`
+
+<br/><br/>
+
+### Cloud & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,cloudflare&perline=10&theme=dark" />
+
+<br/><br/>
+
+`AWS` · `Azure` · `Google Cloud` · `Terraform` · `Cloudflare` · `Infrastructure Workflows` · `Cloud Architecture`
+
+<br/><br/>
+
+### CI/CD & Release Engineering
+
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions,gitlab,docker,kubernetes&perline=10&theme=dark" />
+
+<br/><br/>
+
+`Jenkins` · `GitHub Actions` · `GitLab CI/CD` · `Release Automation` · `Deployment Strategies` · `Production Readiness`
+
+<br/><br/>
+
+### Observability & Operational Systems
+
+<img src="https://skillicons.dev/icons?i=grafana,prometheus,elasticsearch&perline=10&theme=dark" />
+
+<br/><br/>
+
+`Grafana` · `Prometheus` · `Elasticsearch` · `Monitoring` · `Dashboards` · `Incident Visibility` · `Operational Feedback`
+
+<br/><br/>
+
+### Version Control & Engineering Workflow
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket,vscode&perline=10&theme=dark" />
+
+<br/><br/>
+
+`Git` · `GitHub` · `GitLab` · `Bitbucket` · `VS Code` · `Branching Strategies` · `Code Review`
+
+<br/><br/>
+
+### API, Testing & Developer Tooling
+
+<img src="https://skillicons.dev/icons?i=postman,jest,vitest,cypress&perline=10&theme=dark" />
+
+<br/><br/>
+
+`Postman` · `REST Testing` · `Jest` · `Vitest` · `Cypress` · `API Validation` · `Integration Testing`
+
+<br/><br/>
+
+### Collaboration & Product Delivery
+
+<img src="https://skillicons.dev/icons?i=notion,figma&perline=10&theme=dark" />
+
+<br/><br/>
+
+`JIRA` · `Agile Workflows` · `Notion` · `Figma` · `Requirements Analysis` · `Cross-Functional Delivery`
+
+<br/><br/>
 
 </div>
 
 ---
 
-<div align="center">
-
-## `// CAPABILITY_MATRIX`
-
-</div>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### `01_PRODUCT`
-
-```yaml
-capabilities:
-  - end-to-end ownership
-  - workflow architecture
-  - requirements → systems
-  - product thinking
-  - human-centred design
-  - experience engineering
-```
-
-**Objective**
-
-Build software around real problems rather than isolated technical features.
-
-</td>
-
-<td width="33%" valign="top">
-
-### `02_PLATFORM`
-
-```yaml
-capabilities:
-  - CI/CD
-  - containerization
-  - orchestration
-  - release workflows
-  - automation
-  - developer tooling
-```
-
-**Objective**
-
-Reduce friction between code, infrastructure and production.
-
-</td>
-
-<td width="33%" valign="top">
-
-### `03_SYSTEMS`
-
-```yaml
-capabilities:
-  - architecture
-  - simulations
-  - algorithms
-  - performance
-  - abstractions
-  - computational models
-```
-
-**Objective**
-
-Understand how complex systems behave, interact and evolve.
-
-</td>
-</tr>
-
-<tr>
-<td width="33%" valign="top">
-
-### `04_FULLSTACK`
-
-```yaml
-capabilities:
-  - frontend systems
-  - backend APIs
-  - authentication
-  - state management
-  - data modelling
-  - performance
-```
-
-**Objective**
-
-Own the complete path from interface to persistence.
-
-</td>
-
-<td width="33%" valign="top">
-
-### `05_DATA`
-
-```yaml
-capabilities:
-  - analytics products
-  - visualization
-  - reporting systems
-  - decision support
-  - workflow automation
-  - data architecture
-```
-
-**Objective**
-
-Transform raw information into understandable systems.
-
-</td>
-
-<td width="33%" valign="top">
-
-### `06_EXPERIENCE`
-
-```yaml
-capabilities:
-  - immersive UI
-  - interaction systems
-  - responsive design
-  - visual hierarchy
-  - complexity reduction
-  - intuitive workflows
-```
-
-**Objective**
-
-Make sophisticated systems feel natural to use.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# `// SELECTED_SYSTEMS`
-
-### A portfolio of products, platforms, experiments and computational systems.
-
-</div>
-
----
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-## `ATLASCODE`
-
-### Multi-Language Engineering & Problem Platform
-
-A large-scale engineering platform built around structured programming problems, multi-language execution, validation contracts and system-level correctness.
-
-```yaml
-system:
-  problems: 216
-  languages: 17
-  focus:
-    - execution architecture
-    - language coverage
-    - validation systems
-    - canonical data integrity
-    - platform correctness
-```
-
-**Engineering Themes**
-
-`Platform Architecture` `Multi-Language Systems` `Validation` `Developer Experience`
-
-> Building the infrastructure around code — not merely the interface around it.
-
-</td>
-
-<td width="50%" valign="top">
-
-## `MULTI-DOC RAG`
-
-### Retrieval-Augmented Intelligence Across Documents
-
-A document intelligence system designed to reason across multiple sources rather than treating each document as an isolated information silo.
-
-```yaml
-pipeline:
-  - document ingestion
-  - chunk processing
-  - semantic retrieval
-  - context assembly
-  - grounded generation
-  - multi-source reasoning
-```
-
-**Engineering Themes**
-
-`RAG` `Information Retrieval` `AI Systems` `Context Engineering`
-
-> Turning fragmented documents into a queryable knowledge surface.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-## `AI ORACLE`
-
-### Fantasy Intelligence Experience
-
-An experimental AI-driven experience combining conversational systems with fantasy interaction models, oracle-like guidance and immersive product design.
-
-```yaml
-experience:
-  - conversational AI
-  - fantasy systems
-  - oracle interactions
-  - tarot-inspired flows
-  - immersive interface
-```
-
-**Engineering Themes**
-
-`Generative AI` `Experience Design` `Conversational Systems` `Creative Engineering`
-
-> Exploring what happens when AI becomes part of a world, not just a chat box.
-
-</td>
-
-<td width="50%" valign="top">
-
-## `ANIEXPLORE`
-
-### Anime Discovery & Exploration Platform
-
-A visual exploration experience designed around discovery, search and intuitive navigation through entertainment data.
-
-```yaml
-product:
-  - discovery workflows
-  - search experience
-  - responsive interface
-  - external data integration
-  - visual exploration
-```
-
-**Engineering Themes**
-
-`Product Engineering` `Frontend Systems` `API Integration` `Discovery UX`
-
-> Designing exploration as an experience rather than a database query.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-## `// LIVE_GITHUB_TELEMETRY`
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhouvana&theme=github_dark" width="100%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=bhouvana&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" width="49%" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bhouvana&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF" width="49%" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhouvana&theme=github_dark" width="49%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bhouvana&theme=github_dark" width="49%" />
-
-</div>
-
----
-
-<div align="center">
-
-## `// CONTRIBUTION_SIGNAL`
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhouvana&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Engineering%20Activity%20Signal" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-## `// CONTRIBUTION_ENGINE`
-
-<img src="https://raw.githubusercontent.com/bhouvana/bhouvana/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph" />
-
-</div>
-
----
-
-<div align="center">
-
-## `// ENGINEERING_RUNTIME`
-
-</div>
-
-```bash
-bhouvana@engineering-system:~$ ./runtime --verbose
-
-[BOOT]       Loading systems thinking..................... OK
-[BOOT]       Loading product intuition.................... OK
-[BOOT]       Loading full-stack engineering............... OK
-[BOOT]       Loading platform architecture................ OK
-[BOOT]       Loading automation mindset................... OK
-[BOOT]       Loading observability awareness.............. OK
-[BOOT]       Loading unreasonable curiosity............... OK
-
-[SCAN]       Searching for unnecessary complexity...
-[FOUND]      Repetitive workflow
-[ACTION]     Automate
-
-[SCAN]       Searching for opaque architecture...
-[FOUND]      Hidden coupling
-[ACTION]     Model system boundaries
-
-[SCAN]       Searching for developer friction...
-[FOUND]      Repeated cognitive overhead
-[ACTION]     Build abstraction
-
-[SCAN]       Searching for confusing experience...
-[FOUND]      Complexity exposed to user
-[ACTION]     Redesign interface
-
-────────────────────────────────────────────────────────────
-
-SYSTEM STATUS: OPERATIONAL
-
-PRIMARY DIRECTIVE:
-> Build systems that remain understandable as they grow.
-```
-
----
-
-<div align="center">
-
-## `// OBSERVABILITY_MODEL`
-
-</div>
+## 05 / SYSTEM VIEW
 
 ```text
-┌─────────────────────── SYSTEM TELEMETRY ───────────────────────┐
-│                                                               │
-│  PRODUCT SIGNAL        ████████████████████░░   ACTIVE         │
-│  SYSTEMS THINKING      ██████████████████████   ACTIVE         │
-│  PLATFORM MINDSET      ███████████████████░░░   ACTIVE         │
-│  AUTOMATION DRIVE      █████████████████████░   ACTIVE         │
-│  CURIOSITY             ██████████████████████   CRITICAL       │
-│  TOLERANCE FOR CHAOS   ███████░░░░░░░░░░░░░░   LOW            │
-│                                                               │
-│  CURRENT MODE: BUILD → OBSERVE → LEARN → IMPROVE               │
-│                                                               │
-└───────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│                         EXPERIENCE                          │
+│                                                             │
+│     Interfaces · Workflows · Interaction · Information      │
+├─────────────────────────────────────────────────────────────┤
+│                         APPLICATION                         │
+│                                                             │
+│        Frontend · Backend · APIs · Authentication           │
+├─────────────────────────────────────────────────────────────┤
+│                            DATA                             │
+│                                                             │
+│          Models · Persistence · Queries · Analytics         │
+├─────────────────────────────────────────────────────────────┤
+│                         PLATFORM                            │
+│                                                             │
+│       Containers · CI/CD · Automation · Orchestration       │
+├─────────────────────────────────────────────────────────────┤
+│                         OPERATIONS                          │
+│                                                             │
+│      Deployment · Monitoring · Reliability · Feedback       │
+└─────────────────────────────────────────────────────────────┘
+
+                         ▲
+                         │
+                  SYSTEMS THINKING
+                         │
+                         ▼
+
+        Every layer changes the behaviour of the whole.
 ```
 
 ---
 
-<div align="center">
+## 06 / ARCHITECTURE PERSPECTIVE
 
-## `// SYSTEM_LOOP`
+<div align="center">
 
 ```mermaid
 flowchart LR
-    A["Problem"] --> B["Understand"]
-    B --> C["Model"]
-    C --> D["Architect"]
-    D --> E["Build"]
-    E --> F["Deploy"]
-    F --> G["Observe"]
-    G --> H["Learn"]
-    H --> I["Improve"]
-    I -.-> B
+    A["Human Need"] --> B["Product Model"]
+    B --> C["System Architecture"]
+
+    C --> D["Interface"]
+    C --> E["Services"]
+    C --> F["Data"]
+
+    D --> G["Platform"]
+    E --> G
+    F --> G
+
+    G --> H["Deployment"]
+    H --> I["Observability"]
+    I --> J["Operational Learning"]
+    J -.-> B
 ```
 
 </div>
 
----
+The system does not end when code is merged.
 
-<div align="center">
+Production behaviour is part of the architecture.
 
-## `// FASCINATION_INDEX`
+Deployment is part of engineering.
 
-</div>
+Observability is part of understanding.
 
-```diff
-+ Internal Developer Platforms
-+ Developer Experience & Engineering Productivity
-+ Systems Design & Architecture
-+ AI-Native Products
-+ Retrieval-Augmented Systems
-+ Cloud Infrastructure
-+ Platform Engineering
-+ Data Products & Analytics
-+ Financial Systems & Simulations
-+ Computational Models
-+ Visual Simulators
-+ High-Fidelity Interfaces
-+ Production Observability
-+ Automation at Scale
-```
+Feedback is part of design.
 
 ---
 
-<div align="center">
-
-## `// ENGINEERING_PRINCIPLES`
-
-</div>
+## 07 / AREAS OF INTEREST
 
 ```text
-PRINCIPLE_01  → Understand before abstracting.
+01   Internal Developer Platforms
 
-PRINCIPLE_02  → Design for humans, not architecture diagrams.
+02   Systems Design & Architecture
 
-PRINCIPLE_03  → Automate repeated complexity.
+03   Developer Experience
 
-PRINCIPLE_04  → Observability is part of the system.
+04   Cloud Infrastructure
 
-PRINCIPLE_05  → Infrastructure decisions affect product outcomes.
+05   Platform Engineering
 
-PRINCIPLE_06  → Developer experience compounds over time.
+06   Data Products & Analytics
 
-PRINCIPLE_07  → Simple interfaces may hide sophisticated machinery.
+07   Financial Systems & Simulations
 
-PRINCIPLE_08  → Reliability begins with understandable systems.
+08   Computational Models
 
-PRINCIPLE_09  → The best abstraction removes cognitive load.
+09   Visual Simulation Systems
 
-PRINCIPLE_10  → Build systems that can explain themselves.
+10   Production Observability
+
+11   Infrastructure Automation
+
+12   Distributed Systems
+
+13   High-Fidelity Interfaces
+
+14   Engineering Productivity
+
+15   Decision-Support Systems
+
+16   Performance Engineering
+```
+
+These areas share a common theme:
+
+> **Making complex systems easier to understand, operate, and evolve.**
+
+---
+
+## 08 / ENGINEERING PRINCIPLES
+
+```text
+01  Understand the problem before designing the abstraction.
+
+
+02  Optimize for the behaviour of the whole system.
+
+
+03  Automate repeated complexity.
+
+
+04  Treat observability as part of the architecture.
+
+
+05  Design interfaces around human decisions.
+
+
+06  Keep operational reality connected to product thinking.
+
+
+07  Prefer explicit constraints over accidental complexity.
+
+
+08  Build systems that remain understandable as they grow.
+
+
+09  Reduce cognitive overhead before adding functionality.
+
+
+10  Treat developer experience as an engineering problem.
+
+
+11  Make failure states observable.
+
+
+12  Design systems that can explain their own behaviour.
 ```
 
 ---
 
+## 09 / ENGINEERING LOOP
+
+```text
+┌─────────────┐
+│   OBSERVE   │
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│ UNDERSTAND  │
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│    MODEL    │
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│  ARCHITECT  │
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│    BUILD    │
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│   DEPLOY    │
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│   MEASURE   │
+└──────┬──────┘
+       │
+       └──────────────────────────► OBSERVE
+```
+
+---
+
+## 10 / GITHUB ACTIVITY
+
 <div align="center">
 
-## `// ACTIVITY_STREAM`
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bhouvana&bg_color=0d1117&color=8b949e&line=58a6ff&point=c9d1d9&area=false&hide_border=true&custom_title=Contribution%20Activity" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bhouvana&theme=github_dark&utcOffset=5.5" width="49%" />
+</div>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhouvana&theme=github_dark" width="49%" />
+---
+
+## 11 / ENGINEERING SIGNAL
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhouvana&show_icons=true&theme=transparent&hide_border=true&title_color=c9d1d9&text_color=8b949e&icon_color=58a6ff&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=bhouvana&theme=transparent&hide_border=true&stroke=30363d&ring=58a6ff&fire=8b949e&currStreakLabel=c9d1d9&sideLabels=8b949e&dates=6e7681" />
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhouvana&theme=github_dark" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bhouvana&theme=github_dark" />
+
+</div>
+
+---
+
+## 12 / CONTRIBUTION LANDSCAPE
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhouvana&theme=github_dark" />
+
+</div>
+
+---
+
+## 13 / WORKING PHILOSOPHY
+
+```text
+$ define engineering
+
+Engineering is not only the act of building software.
+
+It is the process of:
+
+    understanding constraints
+    modelling systems
+    designing boundaries
+    managing complexity
+    observing behaviour
+    learning from production
+    improving outcomes
+
+
+$ define architecture
+
+Architecture is not the diagram.
+
+Architecture is the set of decisions
+that determine how a system behaves
+when reality begins interacting with it.
+
+
+$ define infrastructure
+
+Infrastructure is not separate from the product.
+
+It determines:
+
+    how software is delivered
+    how failure is handled
+    how systems scale
+    how engineers operate
+    how quickly teams can learn
+
+
+$ define impact
+
+A system becomes valuable when people can:
+
+    use it
+    understand it
+    operate it
+    observe it
+    evolve it
+
+without unnecessary friction.
+
+
+$ define objective
+
+Build powerful systems.
+
+Keep them understandable.
+```
+
+---
+
+## 14 / CURRENT DIRECTION
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=16&duration=3300&pause=1200&color=8B949E&center=true&vCenter=true&repeat=true&width=820&height=45&lines=Understanding+systems+across+layers.;Building+from+architecture+to+experience.;Reducing+operational+and+cognitive+friction.;Connecting+product+thinking+with+engineering+reality.;Making+complexity+understandable." />
 
 </div>
 
@@ -592,27 +614,28 @@ PRINCIPLE_10  → Build systems that can explain themselves.
 
 <div align="center">
 
-## `// FINAL_TRANSMISSION`
+<br/>
+
+# Build deliberately.
+
+### Observe continuously.
+
+### Simplify relentlessly.
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&repeat=true&width=900&height=90&lines=I+build+products.;I+design+systems.;I+automate+complexity.;I+care+about+how+technology+feels+to+humans.;I+want+powerful+systems+to+remain+understandable." />
+**Bhouvana Vishwakarma**
+
+`Product Engineering · Platform Engineering · Systems Thinking`
 
 <br/>
 
-### `BUILDING SYSTEMS THAT SIMPLIFY COMPLEXITY`
+*"Complexity is inevitable. Understanding it should not be."*
 
-**Product Engineering × Platform Engineering × Systems Thinking**
+<br/><br/>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=14&duration=4200&pause=1600&color=6E7681&center=true&vCenter=true&repeat=true&width=760&height=35&lines=Problem+%E2%86%92+Model+%E2%86%92+Architecture+%E2%86%92+System+%E2%86%92+Production+%E2%86%92+Learning" />
 
-```text
-"Complexity is inevitable.
- Understanding it should not be."
-```
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,45:0d1b2a,75:050b14,100:000000&height=180&section=footer" width="100%" />
+<br/><br/>
 
 </div>
