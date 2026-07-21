@@ -17,10 +17,6 @@
 
 <br/><br/>
 
-<sub>BUILDING SYSTEMS THAT SIMPLIFY COMPLEXITY</sub>
-
-<br/><br/>
-
 </div>
 
 ---
