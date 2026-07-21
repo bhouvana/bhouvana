@@ -7,7 +7,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=30&duration=1&pause=1000&color=F0F6FC&center=true&vCenter=true&repeat=false&width=850&height=55&lines=Bhouvana+Vishwakarma" />
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=30&duration=1&pause=1000&color=F0F6FC&center=true&vCenter=true&repeat=false&width=850&height=55&lines=N+Bhouvana+Vishwakarma" />
 
 <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=16&duration=2600&pause=700&color=58A6FF&center=true&vCenter=true&repeat=true&width=900&height=40&lines=Product+Engineering+%E2%86%92+Production;Full-Stack+Systems+%E2%86%92+Platform+Infrastructure;Architecture+%E2%86%92+Automation+%E2%86%92+Observability;Complexity+%E2%86%92+Abstraction+%E2%86%92+Clarity" />
 
