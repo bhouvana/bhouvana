@@ -1,153 +1,113 @@
-# N Bhouvana Vishwakarma
+<div align="center">
 
-::: {align="center"}
-`<br/>`{=html}
+<br/>
 
-`<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=30&duration=1&pause=1000&color=F0F6FC&center=true&vCenter=true&repeat=false&width=820&height=55&lines=N+Bhouvana+Vishwakarma" />`{=html}
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=32&duration=1&pause=1000&color=F0F6FC&center=true&vCenter=true&repeat=false&width=820&height=55&lines=N+Bhouvana+Vishwakarma" alt="N Bhouvana Vishwakarma" />
 
-`<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=16&duration=2600&pause=700&color=58A6FF&center=true&vCenter=true&repeat=true&width=820&height=40&lines=Product+Engineering+→+Production;Full-Stack+Systems+→+Platform+Infrastructure;Architecture+→+Automation+→+Observability;Complexity+→+Abstraction+→+Clarity" />`{=html}
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=16&duration=2600&pause=700&color=8B949E&center=true&vCenter=true&repeat=true&width=820&height=30&lines=Product+engineering%2C+end+to+end;Full-stack+systems+%E2%86%92+platform+infrastructure;Architecture+%E2%86%92+automation+%E2%86%92+observability" alt="typing subtitle" />
 
-`<br/>`{=html}
+<br/>
 
-`PRODUCT ENGINEERING` `PLATFORM` `DEVOPS` `SYSTEMS`
+**Build powerful systems. Keep them understandable.**
 
-`<br/>`{=html}`<br/>`{=html}
+<br/>
 
-> Build powerful systems. Keep them understandable.
-:::
+![Product Engineering](https://img.shields.io/badge/-Product%20Engineering-111111?style=flat-square)
+![Platform](https://img.shields.io/badge/-Platform-111111?style=flat-square)
+![DevOps](https://img.shields.io/badge/-DevOps-111111?style=flat-square)
+![Systems Design](https://img.shields.io/badge/-Systems%20Design-111111?style=flat-square)
 
-------------------------------------------------------------------------
+</div>
 
-# `01 / SYSTEM`
+<br/>
 
-::: {align="center"}
-``` text
-PROBLEM → MODEL → ARCHITECT → BUILD
-                    │
-                    ▼
-LEARN ← OBSERVE ← DEPLOY ← SYSTEM
-  │
-  └────────────→ ITERATE
-```
+## About
 
-I work across **product engineering**, **application systems**,
-**platform infrastructure**, **developer experience**, and **production
-engineering**.
-:::
+I work across the full stack — from interfaces people touch to the platforms that keep them running. My focus sits at the intersection of **product engineering** and **production engineering**: shipping features that matter, then building the infrastructure, automation, and observability that let them survive contact with real users.
 
-------------------------------------------------------------------------
+I care less about using the most sophisticated tool and more about picking the right one — and making sure the next person who opens the codebase understands why.
 
-# `02 / ENGINEERING CONTROL PLANE`
+<br/>
 
-::: {align="center"}
-### LANGUAGES / COMPUTE
+## Currently Focused On
 
-`<img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp,bash,powershell&theme=dark" />`{=html}
+- Internal developer platforms
+- Platform engineering & cloud infrastructure
+- Systems design & architecture
+- Developer experience
+- Data products & analytics
+- Computational models & simulations
 
-### INTERFACE SYSTEMS
+<br/>
 
-`<img src="https://skillicons.dev/icons?i=react,vite,nextjs,html,css,tailwind,redux,figma&theme=dark" />`{=html}
+## Toolkit
 
-### SERVICE ARCHITECTURE
+<table>
+<tr>
+<td valign="top" width="50%">
 
-`<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,postman&theme=dark" />`{=html}
+**Languages & Compute**
+<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp,bash,powershell&theme=dark" alt="languages" />
 
-### DATA
+**Interface Systems**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,nextjs,html,css,tailwind,redux,figma&theme=dark" alt="frontend" />
 
-`<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,sqlite&theme=dark" />`{=html}
+**Service Architecture**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,postman&theme=dark" alt="backend" />
 
-### PLATFORM
+**Data**
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,sqlite&theme=dark" alt="data" />
 
-`<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,terraform,aws,azure,gcp&theme=dark" />`{=html}
+</td>
+<td valign="top" width="50%">
 
-### DELIVERY
+**Platform & Infrastructure**
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,terraform,aws,azure,gcp&theme=dark" alt="platform" />
 
-`<img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab,jenkins&theme=dark" />`{=html}
+**Delivery**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab,jenkins&theme=dark" alt="delivery" />
 
-### OBSERVABILITY
+**Observability & Testing**
+<br/>
+<img src="https://skillicons.dev/icons?i=grafana,prometheus,elasticsearch,vscode,jest,vitest,cypress&theme=dark" alt="observability" />
 
-`<img src="https://skillicons.dev/icons?i=grafana,prometheus,elasticsearch,vscode,jest,vitest,cypress&theme=dark" />`{=html}
-:::
+</td>
+</tr>
+</table>
 
-------------------------------------------------------------------------
+<br/>
 
-# `03 / OPERATING RANGE`
+## Featured Work
 
-::: {align="center"}
-``` text
-EXPERIENCE
-     │
-     ▼
-APPLICATIONS
-     │
-     ▼
-SERVICES
-     │
-     ▼
-DATA
-     │
-     ▼
-PLATFORM
-     │
-     ▼
-DEPLOYMENT
-     │
-     ▼
-OBSERVABILITY
-```
-:::
+**Algorithm Atlas**
+Interactive computer science platform pairing 237 algorithm visualizations with 216 coding challenges, a multi-language execution engine, and AI-assisted debugging.
 
-------------------------------------------------------------------------
+**NovaOS**
+A full Linux desktop in the browser — container-powered, one-command startup, built for a browser-native development environment.
 
-# `04 / CURRENT VECTOR`
+<br/>
 
--   Internal Developer Platforms
--   Platform Engineering
--   Systems Design & Architecture
--   Cloud Infrastructure
--   Developer Experience
--   Data Products & Analytics
--   Computational Models & Simulations
+## Principles
 
-------------------------------------------------------------------------
+- Understand before abstracting
+- Build products, not features
+- Automate repeated complexity
+- Observe systems in production
+- Design around human decisions
+- Reduce cognitive overhead
+- Keep powerful systems understandable
 
-# `05 / FEATURED BUILDS`
+<br/>
 
-## Algorithm Atlas
+<div align="center">
 
--   237 Interactive Algorithm Visualizations
--   216 Coding Challenges
--   Multi-language Execution Engine
--   AI-assisted Debugging
--   Interactive Computer Science Platform
+**Complexity is inevitable.**
+**Understanding it should not be.**
 
-------------------------------------------------------------------------
-
-## NovaOS
-
--   Linux Desktop in the Browser
--   Container-powered Runtime
--   One-command Startup
--   Browser-native Development Environment
-
-------------------------------------------------------------------------
-
-# `06 / PRINCIPLES`
-
-``` diff
-+ Understand before abstracting.
-+ Build products, not features.
-+ Automate repeated complexity.
-+ Observe systems in production.
-+ Design around human decisions.
-+ Reduce cognitive overhead.
-+ Keep powerful systems understandable.
-```
-
-------------------------------------------------------------------------
-
-::: {align="center"}
-### COMPLEXITY IS INEVITABLE.
-
-## UNDERSTANDING IT SHOULD NOT BE.
-:::
+</div>
