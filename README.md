@@ -18,18 +18,18 @@
 
 # `01 / SYSTEM`
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   PROBLEM  ──→  MODEL  ──→  ARCHITECT  ──→  BUILD            │
-│                                             │                │
-│                                             ▼                │
-│   LEARN    ←──  OBSERVE  ←──  DEPLOY  ←──  SYSTEM            │
-│      │                                                       │
-│      └──────────────────────→ ITERATE                        │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+                                                                ```text
+                                                                ┌──────────────────────────────────────────────────────────────┐
+                                                                │                                                              │
+                                                                │   PROBLEM  ──→  MODEL  ──→  ARCHITECT  ──→  BUILD            │
+                                                                │                                             │                │
+                                                                │                                             ▼                │
+                                                                │   LEARN    ←──  OBSERVE  ←──  DEPLOY  ←──  SYSTEM            │
+                                                                │      │                                                       │
+                                                                │      └──────────────────────→ ITERATE                        │
+                                                                │                                                              │
+                                                                └──────────────────────────────────────────────────────────────┘
+                                                                ```
 
 <div align="center">
 
@@ -148,7 +148,7 @@ developer experience, and production engineering.**
 │  Complete Linux desktop running in the browser              │
 │  • Container-powered runtime                                │
 │  • Browser-based desktop environment                        │
-│  • Zero installation                                        │
+│  • One line installation                                    │
 │  • Production-ready development workspace                   │
 │                                                              │
 ├──────────────────────────────────────────────────────────────┤
@@ -195,4 +195,4 @@ developer experience, and production engineering.**
 <br/>
 
 </div>
-````
+
