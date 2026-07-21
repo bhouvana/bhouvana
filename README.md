@@ -198,10 +198,4 @@ The objective is simple:
 
 <br/>
 
-**Bhouvana Vishwakarma**
-
-`Product Engineering × Platform Engineering × Systems Thinking`
-
-<br/><br/>
-
 </div>
