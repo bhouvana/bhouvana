@@ -1,0 +1,65 @@
+<svg width="620" height="250" viewBox="0 0 620 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="scanBlur" x="-20%" y="-100%" width="140%" height="300%">
+      <feGaussianBlur stdDeviation="0 6"/>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="619" height="249" rx="10" fill="#0A0E14" stroke="#1C2530"/>
+
+  <g stroke="#4FD1FF" stroke-width="2" fill="none">
+    <path d="M12,28 L12,12 L28,12"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/></path>
+    <path d="M592,12 L608,12 L608,28"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="0.6s" repeatCount="indefinite"/></path>
+    <path d="M608,222 L608,238 L592,238"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="1.2s" repeatCount="indefinite"/></path>
+    <path d="M28,238 L12,238 L12,222"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="1.8s" repeatCount="indefinite"/></path>
+  </g>
+
+  <text x="592" y="30" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.5" fill="#6E7A87">SCANNING</text>
+
+  <!-- scanning highlight band -->
+  <rect x="16" y="14" width="588" height="34" rx="4" fill="#4FD1FF" opacity="0.10" filter="url(#scanBlur)">
+    <animate attributeName="y" values="14;50;86;122;158;194;14" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="16" y="14" width="3" height="34" fill="#4FD1FF">
+    <animate attributeName="y" values="14;50;86;122;158;194;14" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- rows: index label, dim base text, bright scanned overlay -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="0.5">
+    <text x="32" y="37" fill="#3A4553" font-size="12">01</text>
+    <text x="64" y="37" fill="#8A97A4">Internal developer platforms</text>
+    <text x="64" y="37" fill="#E6EDF3">Internal developer platforms
+      <animate attributeName="opacity" values="1;0;0;0;0;0;1" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="32" y="73" fill="#3A4553" font-size="12">02</text>
+    <text x="64" y="73" fill="#8A97A4">Platform engineering &amp; cloud infrastructure</text>
+    <text x="64" y="73" fill="#E6EDF3">Platform engineering &amp; cloud infrastructure
+      <animate attributeName="opacity" values="0;1;0;0;0;0;0" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="32" y="109" fill="#3A4553" font-size="12">03</text>
+    <text x="64" y="109" fill="#8A97A4">Systems design &amp; architecture</text>
+    <text x="64" y="109" fill="#E6EDF3">Systems design &amp; architecture
+      <animate attributeName="opacity" values="0;0;1;0;0;0;0" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="32" y="145" fill="#3A4553" font-size="12">04</text>
+    <text x="64" y="145" fill="#8A97A4">Developer experience</text>
+    <text x="64" y="145" fill="#E6EDF3">Developer experience
+      <animate attributeName="opacity" values="0;0;0;1;0;0;0" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="32" y="181" fill="#3A4553" font-size="12">05</text>
+    <text x="64" y="181" fill="#8A97A4">Data products &amp; analytics</text>
+    <text x="64" y="181" fill="#E6EDF3">Data products &amp; analytics
+      <animate attributeName="opacity" values="0;0;0;0;1;0;0" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="32" y="217" fill="#3A4553" font-size="12">06</text>
+    <text x="64" y="217" fill="#8A97A4">Computational models &amp; simulations</text>
+    <text x="64" y="217" fill="#E6EDF3">Computational models &amp; simulations
+      <animate attributeName="opacity" values="0;0;0;0;0;1;0" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>

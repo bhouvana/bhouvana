@@ -1,0 +1,43 @@
+<svg width="620" height="200" viewBox="0 0 620 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glowA" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="barGradA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4FD1FF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#4FD1FF" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="619" height="199" rx="10" fill="#0A0E14" stroke="#1C2530"/>
+
+  <g stroke="#4FD1FF" stroke-width="2" fill="none">
+    <path d="M12,28 L12,12 L28,12"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" repeatCount="indefinite"/></path>
+    <path d="M592,12 L608,12 L608,28"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.5s" repeatCount="indefinite"/></path>
+    <path d="M608,172 L608,188 L592,188"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1s" repeatCount="indefinite"/></path>
+    <path d="M28,188 L12,188 L12,172"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.5s" repeatCount="indefinite"/></path>
+  </g>
+
+  <text x="40" y="38" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#6E7A87">PROJECT_01</text>
+  <circle cx="590" cy="34" r="4" fill="#4FD1FF"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+
+  <text x="40" y="76" font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="600" letter-spacing="2" fill="#E6EDF3" filter="url(#glowA)">ALGORITHM ATLAS</text>
+
+  <text x="40" y="104" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9AA7B4">Interactive CS platform &#8212; multi-language execution engine</text>
+  <text x="40" y="122" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9AA7B4">with AI-assisted debugging.</text>
+
+  <text x="40" y="154" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1" fill="#6E7A87">VISUALIZATIONS</text>
+  <rect x="180" y="146" width="200" height="6" rx="3" fill="#161F29"/>
+  <rect x="180" y="146" width="0" height="6" rx="3" fill="url(#barGradA)">
+    <animate attributeName="width" values="0;0;200;200;0" keyTimes="0;0.1;0.5;0.85;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="392" y="154" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#4FD1FF">237</text>
+
+  <text x="40" y="178" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1" fill="#6E7A87">CHALLENGES</text>
+  <rect x="180" y="170" width="200" height="6" rx="3" fill="#161F29"/>
+  <rect x="180" y="170" width="0" height="6" rx="3" fill="url(#barGradA)">
+    <animate attributeName="width" values="0;0;182;182;0" keyTimes="0;0.15;0.55;0.85;1" dur="6s" begin="0.3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="392" y="178" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#4FD1FF">216</text>
+</svg>

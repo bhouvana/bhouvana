@@ -1,14 +1,8 @@
 <!--
-  This file is meant to live at the root of a repo named exactly `bhouvana`
-  (GitHub's special "profile README" repo). It assumes:
-    - default branch: main
-    - assets/banner.svg and assets/divider.svg committed at the paths referenced below
-    - .github/workflows/snake.yml committed, with Actions enabled and
-      Settings -> Actions -> General -> Workflow permissions set to "Read and write"
-      (required once, so the snake workflow can push to the `output` branch)
-  Until that workflow has run at least once, the contribution-snake image near the
-  bottom will not resolve — everything else (stats, streak, trophy, activity graph)
-  is a live third-party render and needs no setup beyond the username below.
+  Lives at the root of a repo named exactly `bhouvana` (GitHub's profile-README repo).
+  Assumes default branch `main` and assets/*.svg committed at the paths referenced below.
+  Every graphic in this file is a hand-built, self-contained SVG using native SMIL
+  animation — no external stats services, no JS, nothing that can go stale or break.
 -->
 
 <div align="center">
@@ -28,7 +22,11 @@
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
-## About
+### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> ABOUT
+
+<img src="assets/about-terminal.svg" width="100%" alt="terminal: understand -> build -> observe -> iterate" />
+
+<br/>
 
 I work across the full stack — from interfaces people touch to the platforms that keep them running. My focus sits at the intersection of **product engineering** and **production engineering**: shipping features that matter, then building the infrastructure, automation, and observability that let them survive contact with real users.
 
@@ -36,18 +34,13 @@ I care less about using the most sophisticated tool and more about picking the r
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
-## Currently Focused On
+### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> CURRENTLY FOCUSED ON
 
-- Internal developer platforms
-- Platform engineering & cloud infrastructure
-- Systems design & architecture
-- Developer experience
-- Data products & analytics
-- Computational models & simulations
+<img src="assets/focus-radar.svg" width="100%" alt="Internal developer platforms, platform engineering and cloud infrastructure, systems design and architecture, developer experience, data products and analytics, computational models and simulations" />
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
-## Toolkit
+### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> TOOLKIT
 
 <table>
 <tr>
@@ -88,58 +81,21 @@ I care less about using the most sophisticated tool and more about picking the r
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
+<img src="assets/circuit.svg" width="100%" height="40" alt="" />
 
-## Live Metrics
+### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> FEATURED WORK
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=bhouvana&show_icons=true&hide_border=true&theme=transparent&bg_color=00000000&title_color=4FD1FF&icon_color=4FD1FF&text_color=E6EDF3&hide_rank=false" width="49%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhouvana&layout=compact&hide_border=true&theme=transparent&bg_color=00000000&title_color=4FD1FF&text_color=E6EDF3" width="38%" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=bhouvana&theme=transparent&hide_border=true&background=00000000&ring=4FD1FF&fire=4FD1FF&currStreakLabel=4FD1FF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=6E7A87&dates=6E7A87" width="90%" alt="GitHub streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhouvana&theme=react-dark&hide_border=true&bg_color=00000000&color=4FD1FF&line=4FD1FF&point=E6EDF3&area=true&area_color=4FD1FF" width="90%" alt="Contribution activity graph" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=bhouvana&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="90%" alt="Trophies" />
+<img src="assets/project-atlas.svg" width="100%" alt="Algorithm Atlas: interactive CS platform, 237 visualizations, 216 coding challenges, multi-language execution engine, AI-assisted debugging" />
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhouvana/bhouvana/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhouvana/bhouvana/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/bhouvana/bhouvana/output/github-contribution-grid-snake.svg" width="90%" alt="Contribution snake" />
-</picture>
-
-</div>
+<img src="assets/project-novaos.svg" width="100%" alt="NovaOS: full Linux desktop in the browser, container-powered, one-command startup" />
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
-## Featured Work
+### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> PRINCIPLES
 
-**Algorithm Atlas**
-Interactive computer science platform pairing 237 algorithm visualizations with 216 coding challenges, a multi-language execution engine, and AI-assisted debugging.
-
-**NovaOS**
-A full Linux desktop in the browser — container-powered, one-command startup, built for a browser-native development environment.
-
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
-## Principles
-
-- Understand before abstracting
-- Build products, not features
-- Automate repeated complexity
-- Observe systems in production
-- Design around human decisions
-- Reduce cognitive overhead
-- Keep powerful systems understandable
+<img src="assets/principles-boot.svg" width="100%" alt="Understand before abstracting. Build products, not features. Automate repeated complexity. Observe systems in production. Design around human decisions. Reduce cognitive overhead. Keep powerful systems understandable." />
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
