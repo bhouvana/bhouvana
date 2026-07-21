@@ -20,8 +20,6 @@
 
 <br/>
 
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> ABOUT
 
 <img src="assets/about-terminal.svg" width="100%" alt="terminal: understand -> build -> observe -> iterate" />
@@ -32,13 +30,9 @@ I work across the full stack — from interfaces people touch to the platforms t
 
 I care less about using the most sophisticated tool and more about picking the right one — and making sure the next person who opens the codebase understands why.
 
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> CURRENTLY FOCUSED ON
 
 <img src="assets/focus-terminal.svg" width="100%" alt="Internal developer platforms, platform engineering and cloud infrastructure, systems design and architecture, developer experience, data products and analytics, computational models and simulations" />
-
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> TOOLKIT
 
@@ -73,8 +67,6 @@ I care less about using the most sophisticated tool and more about picking the r
 
 <img src="assets/terminal-frame-bottom.svg" width="100%" height="14" alt="" />
 
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> FEATURED WORK
 
 <img src="assets/project-atlas-terminal.svg" width="100%" alt="Algorithm Atlas: interactive CS platform, 237 visualizations, 216 coding challenges, multi-language execution engine, AI-assisted debugging" />
@@ -83,12 +75,8 @@ I care less about using the most sophisticated tool and more about picking the r
 
 <img src="assets/project-novaos-terminal.svg" width="100%" alt="NovaOS: full Linux desktop in the browser, container-powered, one-command startup" />
 
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> PRINCIPLES
 
 <img src="assets/principles-terminal.svg" width="100%" alt="Understand before abstracting. Build products, not features. Automate repeated complexity. Observe systems in production. Design around human decisions. Reduce cognitive overhead. Keep powerful systems understandable." />
-
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 <img src="assets/closing.svg" width="100%" alt="Complexity is inevitable. Understanding it should not be." />
