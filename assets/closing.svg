@@ -1,40 +1,36 @@
-<svg width="900" height="170" viewBox="0 0 900 170" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="180" viewBox="0 0 900 180" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="scanGradClose" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#4FD1FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#4FD1FF" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#4FD1FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="glowClose" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <clipPath id="outerRoundClosing">
+      <rect x="0.5" y="0.5" width="899" height="179" rx="8"/>
+    </clipPath>
+    <clipPath id="typeClipClosing">
+      <rect x="0" y="46" height="28" width="0">
+        <animate attributeName="width" from="0" to="270" dur="1.4s" begin="0.3s" fill="freeze"/>
+      </rect>
+    </clipPath>
   </defs>
+  <g clip-path="url(#outerRoundClosing)">
+    <rect x="0.5" y="0.5" width="899" height="179" fill="#0D1117"/>
+    <rect x="0.5" y="0.5" width="899" height="30" fill="#161B22"/>
+    <circle cx="22" cy="15.5" r="5.5" fill="#FF5F56"/>
+    <circle cx="42" cy="15.5" r="5.5" fill="#FFBD2E"/>
+    <circle cx="62" cy="15.5" r="5.5" fill="#27C93F"/>
+    <text x="450" y="20" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#7D8590" letter-spacing="1">~/status.sh</text>
 
-  <rect x="0.5" y="0.5" width="899" height="169" rx="10" fill="#0D1117" stroke="#30363D"/>
+    <text x="28" y="68" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="19" fill="#4FD1FF">$</text>
+    <g clip-path="url(#typeClipClosing)">
+      <text x="50" y="68" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="19" fill="#E6EDF3">echo $STATUS</text>
+      <rect x="290" y="50" width="10" height="22" fill="#4FD1FF">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
 
-  <g stroke="#4FD1FF" stroke-width="2" fill="none">
-    <path d="M16,40 L16,16 L40,16"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/></path>
-    <path d="M860,16 L884,16 L884,40"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="0.4s" repeatCount="indefinite"/></path>
-    <path d="M884,130 L884,154 L860,154"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="0.8s" repeatCount="indefinite"/></path>
-    <path d="M40,154 L16,154 L16,130"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="1.2s" repeatCount="indefinite"/></path>
+    <text x="28" y="112" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="24" font-weight="600" letter-spacing="1" fill="#E6EDF3" opacity="0">COMPLEXITY IS INEVITABLE.
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2s" fill="freeze"/>
+    </text>
+    <text x="28" y="146" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="24" font-weight="600" letter-spacing="1" fill="#4FD1FF" opacity="0">UNDERSTANDING IT SHOULD NOT BE.
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.5s" fill="freeze"/>
+    </text>
   </g>
-
-  <circle cx="846" cy="28" r="4" fill="#4FD1FF">
-    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
-  </circle>
-  <text x="836" y="32" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#7D8590">STATUS: SHIPPED</text>
-
-  <rect x="0" y="0" width="900" height="3" fill="url(#scanGradClose)">
-    <animateTransform attributeName="transform" type="translate" values="0,-10; 0,190; 0,-10" dur="7s" repeatCount="indefinite"/>
-  </rect>
-
-  <text x="450" y="82" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="600" letter-spacing="2" fill="#E6EDF3" filter="url(#glowClose)">
-    COMPLEXITY IS INEVITABLE.
-    <animate attributeName="opacity" values="0.75;1;0.75" dur="3.6s" repeatCount="indefinite"/>
-  </text>
-  <text x="450" y="122" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="600" letter-spacing="2" fill="#4FD1FF" filter="url(#glowClose)">
-    UNDERSTANDING IT SHOULD NOT BE.
-    <animate attributeName="opacity" values="1;0.65;1" dur="3.6s" begin="0.3s" repeatCount="indefinite"/>
-  </text>
+  <rect x="0.5" y="0.5" width="899" height="179" rx="8" fill="none" stroke="#30363D"/>
 </svg>
