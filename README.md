@@ -1,25 +1,32 @@
+<!--
+  This file is meant to live at the root of a repo named exactly `bhouvana`
+  (GitHub's special "profile README" repo). It assumes:
+    - default branch: main
+    - assets/banner.svg and assets/divider.svg committed at the paths referenced below
+    - .github/workflows/snake.yml committed, with Actions enabled and
+      Settings -> Actions -> General -> Workflow permissions set to "Read and write"
+      (required once, so the snake workflow can push to the `output` branch)
+  Until that workflow has run at least once, the contribution-snake image near the
+  bottom will not resolve — everything else (stats, streak, trophy, activity graph)
+  is a live third-party render and needs no setup beyond the username below.
+-->
+
 <div align="center">
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=32&duration=1&pause=1000&color=F0F6FC&center=true&vCenter=true&repeat=false&width=820&height=55&lines=N+Bhouvana+Vishwakarma" alt="N Bhouvana Vishwakarma" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=16&duration=2600&pause=700&color=8B949E&center=true&vCenter=true&repeat=true&width=820&height=30&lines=Product+engineering%2C+end+to+end;Full-stack+systems+%E2%86%92+platform+infrastructure;Architecture+%E2%86%92+automation+%E2%86%92+observability" alt="typing subtitle" />
+<img src="https://raw.githubusercontent.com/bhouvana/bhouvana/main/assets/banner.svg" alt="N Bhouvana Vishwakarma" width="100%" />
 
 <br/>
 
-**Build powerful systems. Keep them understandable.**
-
-<br/>
-
-![Product Engineering](https://img.shields.io/badge/-Product%20Engineering-111111?style=flat-square)
-![Platform](https://img.shields.io/badge/-Platform-111111?style=flat-square)
-![DevOps](https://img.shields.io/badge/-DevOps-111111?style=flat-square)
-![Systems Design](https://img.shields.io/badge/-Systems%20Design-111111?style=flat-square)
+![Product Engineering](https://img.shields.io/badge/-PRODUCT%20ENGINEERING-0A0E14?style=flat-square)
+![Platform](https://img.shields.io/badge/-PLATFORM-0A0E14?style=flat-square)
+![DevOps](https://img.shields.io/badge/-DEVOPS-0A0E14?style=flat-square)
+![Systems Design](https://img.shields.io/badge/-SYSTEMS%20DESIGN-0A0E14?style=flat-square)
 
 </div>
 
 <br/>
+
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ## About
 
@@ -27,7 +34,7 @@ I work across the full stack — from interfaces people touch to the platforms t
 
 I care less about using the most sophisticated tool and more about picking the right one — and making sure the next person who opens the codebase understands why.
 
-<br/>
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ## Currently Focused On
 
@@ -38,7 +45,7 @@ I care less about using the most sophisticated tool and more about picking the r
 - Data products & analytics
 - Computational models & simulations
 
-<br/>
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ## Toolkit
 
@@ -81,7 +88,38 @@ I care less about using the most sophisticated tool and more about picking the r
 </tr>
 </table>
 
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
+
+## Live Metrics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=bhouvana&show_icons=true&hide_border=true&theme=transparent&bg_color=00000000&title_color=4FD1FF&icon_color=4FD1FF&text_color=E6EDF3&hide_rank=false" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhouvana&layout=compact&hide_border=true&theme=transparent&bg_color=00000000&title_color=4FD1FF&text_color=E6EDF3" width="38%" alt="Top languages" />
+
 <br/>
+
+<img src="https://streak-stats.demolab.com?user=bhouvana&theme=transparent&hide_border=true&background=00000000&ring=4FD1FF&fire=4FD1FF&currStreakLabel=4FD1FF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=6E7A87&dates=6E7A87" width="90%" alt="GitHub streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhouvana&theme=react-dark&hide_border=true&bg_color=00000000&color=4FD1FF&line=4FD1FF&point=E6EDF3&area=true&area_color=4FD1FF" width="90%" alt="Contribution activity graph" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=bhouvana&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="90%" alt="Trophies" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhouvana/bhouvana/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhouvana/bhouvana/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/bhouvana/bhouvana/output/github-contribution-grid-snake.svg" width="90%" alt="Contribution snake" />
+</picture>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ## Featured Work
 
@@ -91,7 +129,7 @@ Interactive computer science platform pairing 237 algorithm visualizations with 
 **NovaOS**
 A full Linux desktop in the browser — container-powered, one-command startup, built for a browser-native development environment.
 
-<br/>
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ## Principles
 
@@ -103,11 +141,15 @@ A full Linux desktop in the browser — container-powered, one-command startup, 
 - Reduce cognitive overhead
 - Keep powerful systems understandable
 
-<br/>
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 <div align="center">
 
 **Complexity is inevitable.**
 **Understanding it should not be.**
+
+<br/>
+
+![Profile views](https://komarev.com/ghpvc/?username=bhouvana&style=flat-square&color=0A0E14&label=SESSIONS)
 
 </div>
