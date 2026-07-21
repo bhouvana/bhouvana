@@ -1,8 +1,3 @@
-<!-- =========================================================
-     BHOUVANA VISHWAKARMA
-     GitHub Profile README
-     ========================================================= -->
-
 <div align="center">
 
 <br/>
@@ -13,14 +8,15 @@
 
 <br/>
 
-`PRODUCT ENGINEERING`    `PLATFORM`    `DEVOPS`    `SYSTEMS`
+`PRODUCT ENGINEERING`    `PLATFORM`    `DEVOPS`    `SYSTEMS`
+
 <br/><br/>
 
 </div>
 
 ---
 
-## `01 / SYSTEM`
+# `01 / SYSTEM`
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
@@ -30,16 +26,15 @@
 │                                             ▼                │
 │   LEARN    ←──  OBSERVE  ←──  DEPLOY  ←──  SYSTEM            │
 │      │                                                       │
-│      └──────────────────────→ ITERATE                         │
+│      └──────────────────────→ ITERATE                        │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
 
 <div align="center">
 
-I work across **product, application systems, infrastructure, and developer experience**.
-
-The objective is simple:
+I work across **product engineering, application systems, platform infrastructure,
+developer experience, and production engineering.**
 
 ### Build powerful systems. Keep them understandable.
 
@@ -47,7 +42,7 @@ The objective is simple:
 
 ---
 
-## `02 / ENGINEERING CONTROL PLANE`
+# `02 / ENGINEERING CONTROL PLANE`
 
 <div align="center">
 
@@ -61,19 +56,11 @@ The objective is simple:
 
 <br/>
 
-`JavaScript` · `TypeScript` · `Python` · `SQL` · `C` · `C++` · `Bash`
-
-<br/><br/>
-
 ### `INTERFACE SYSTEMS`
 
 <img src="https://skillicons.dev/icons?i=react,vite,nextjs,html,css,tailwind,redux,bootstrap,materialui,figma&perline=12&theme=dark" />
 
 <br/>
-
-`React` · `Vite` · `HTML5` · `CSS3` · `Responsive Systems` · `State Management`
-
-<br/><br/>
 
 ### `SERVICE ARCHITECTURE`
 
@@ -81,19 +68,11 @@ The objective is simple:
 
 <br/>
 
-`Node.js` · `Express` · `REST APIs` · `Authentication` · `Middleware` · `API Architecture`
-
-<br/><br/>
-
 ### `DATA SYSTEMS`
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,sqlite&perline=12&theme=dark" />
 
 <br/>
-
-`MongoDB` · `SQL` · `Schema Modelling` · `Query Design` · `Data Architecture`
-
-<br/><br/>
 
 ### `PLATFORM / INFRASTRUCTURE`
 
@@ -101,35 +80,21 @@ The objective is simple:
 
 <br/>
 
-`Containers` · `Orchestration` · `Linux` · `Cloud` · `Infrastructure Workflows`
-
-<br/><br/>
-
 ### `DELIVERY / AUTOMATION`
 
 <img src="https://skillicons.dev/icons?i=jenkins,githubactions,gitlab,git,github,bitbucket&perline=12&theme=dark" />
 
 <br/>
 
-`CI/CD` · `Release Engineering` · `Deployment Automation` · `Production Readiness`
-
-<br/><br/>
-
 ### `OBSERVABILITY / TOOLING`
 
 <img src="https://skillicons.dev/icons?i=grafana,prometheus,elasticsearch,vscode,postman,jest,vitest,cypress&perline=12&theme=dark" />
-
-<br/>
-
-`Monitoring` · `Dashboards` · `Incident Visibility` · `Testing` · `Developer Tooling`
-
-<br/><br/>
 
 </div>
 
 ---
 
-## `03 / OPERATING RANGE`
+# `03 / OPERATING RANGE`
 
 <div align="center">
 
@@ -153,7 +118,7 @@ The objective is simple:
 
 ---
 
-## `04 / CURRENT VECTOR`
+# `04 / CURRENT VECTOR`
 
 <div align="center">
 
@@ -163,10 +128,46 @@ The objective is simple:
 
 ---
 
-## `05 / PRINCIPLES`
+# `05 / FEATURED BUILDS`
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│  ALGORITHM ATLAS                                             │
+│                                                              │
+│  Interactive computer science learning platform              │
+│  • 237 algorithm visualizations                             │
+│  • 216 coding challenges                                    │
+│  • Multi-language execution engine                          │
+│  • AI-assisted debugging and learning                       │
+│                                                              │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  NOVAOS                                                      │
+│                                                              │
+│  Complete Linux desktop running in the browser              │
+│  • Container-powered runtime                                │
+│  • Browser-based desktop environment                        │
+│  • Zero installation                                        │
+│  • Production-ready development workspace                   │
+│                                                              │
+├──────────────────────────────────────────────────────────────┤
+```
+
+<div align="center">
+
+**Building products that combine thoughtful user experience with robust engineering systems.**
+
+</div>
+
+---
+
+# `06 / PRINCIPLES`
 
 ```diff
 + Understand before abstracting.
+
++ Build products, not just features.
 
 + Automate repeated complexity.
 
@@ -194,3 +195,4 @@ The objective is simple:
 <br/>
 
 </div>
+````
