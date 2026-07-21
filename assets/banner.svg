@@ -1,7 +1,7 @@
 <svg width="900" height="280" viewBox="0 0 900 280" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#161F29" stroke-width="1"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#21262D" stroke-width="1"/>
     </pattern>
     <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#4FD1FF" stop-opacity="0"/>
@@ -26,10 +26,10 @@
     </filter>
   </defs>
 
-  <rect width="900" height="280" fill="#0A0E14"/>
+  <rect width="900" height="280" fill="#0D1117"/>
   <rect width="900" height="280" fill="url(#grid)"/>
   <rect width="900" height="280" fill="url(#glow)"/>
-  <rect x="1" y="1" width="898" height="278" fill="none" stroke="#1C2530" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="278" fill="none" stroke="#30363D" stroke-width="1"/>
 
   <!-- corner brackets -->
   <g stroke="#4FD1FF" stroke-width="2" fill="none">
@@ -51,10 +51,10 @@
   <circle cx="846" cy="28" r="4" fill="#4FD1FF">
     <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="836" y="32" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#6E7A87">STATUS: ONLINE</text>
+  <text x="836" y="32" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#7D8590">STATUS: ONLINE</text>
 
   <!-- top-left coordinate readout -->
-  <text x="54" y="32" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#6E7A87">USR://N.B.VISHWAKARMA</text>
+  <text x="54" y="32" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#7D8590">USR://N.B.VISHWAKARMA</text>
 
   <!-- scanning line -->
   <rect x="0" y="0" width="900" height="3" fill="url(#scanGrad)">
@@ -66,7 +66,7 @@
 
   <!-- subtitle: typewriter reveal -->
   <clipPath id="typeClip">
-    <rect x="0" y="0" height="30" width="0">
+    <rect x="0" y="150" height="30" width="0">
       <animate attributeName="width" values="0;0;604;604;0;0" keyTimes="0;0.06;0.4;0.85;0.92;1" dur="8s" repeatCount="indefinite"/>
     </rect>
   </clipPath>
@@ -78,10 +78,10 @@
   </rect>
 
   <!-- data throughput bar -->
-  <rect x="60" y="222" width="780" height="2" fill="#161F29"/>
+  <rect x="60" y="222" width="780" height="2" fill="#21262D"/>
   <rect x="60" y="222" width="140" height="2" fill="url(#barGrad)">
     <animateTransform attributeName="transform" type="translate" values="0,0; 700,0; 0,0" dur="5s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="450" y="248" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#6E7A87">BUILD POWERFUL SYSTEMS &#183; KEEP THEM UNDERSTANDABLE</text>
+  <text x="450" y="248" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#7D8590">BUILD POWERFUL SYSTEMS &#183; KEEP THEM UNDERSTANDABLE</text>
 </svg>

@@ -7,13 +7,13 @@
     </linearGradient>
   </defs>
 
-  <g stroke="#1C2530" stroke-width="1.5">
+  <g stroke="#30363D" stroke-width="1.5">
     <line x1="20" y1="8" x2="880" y2="8"/>
     <line x1="20" y1="20" x2="880" y2="20"/>
     <line x1="20" y1="32" x2="880" y2="32"/>
   </g>
 
-  <g fill="#16202B" stroke="#2A3644" stroke-width="1">
+  <g fill="#161B22" stroke="#30363D" stroke-width="1">
     <circle cx="80" cy="8" r="3"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
     <circle cx="220" cy="8" r="3"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.7s" begin="0.4s" repeatCount="indefinite"/></circle>
     <circle cx="360" cy="8" r="3"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.9s" repeatCount="indefinite"/></circle>

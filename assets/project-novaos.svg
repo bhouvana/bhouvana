@@ -6,7 +6,7 @@
     </filter>
   </defs>
 
-  <rect x="0.5" y="0.5" width="619" height="199" rx="10" fill="#0A0E14" stroke="#1C2530"/>
+  <rect x="0.5" y="0.5" width="619" height="199" rx="10" fill="#0D1117" stroke="#30363D"/>
 
   <g stroke="#4FD1FF" stroke-width="2" fill="none">
     <path d="M12,28 L12,12 L28,12"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" repeatCount="indefinite"/></path>
@@ -15,21 +15,21 @@
     <path d="M28,188 L12,188 L12,172"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.5s" repeatCount="indefinite"/></path>
   </g>
 
-  <text x="40" y="38" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#6E7A87">PROJECT_02</text>
+  <text x="40" y="38" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#7D8590">PROJECT_02</text>
   <circle cx="590" cy="34" r="4" fill="#4FD1FF"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
 
   <text x="40" y="76" font-family="Consolas, 'Courier New', monospace" font-size="26" font-weight="600" letter-spacing="3" fill="#E6EDF3" filter="url(#glowN)">NOVAOS</text>
 
-  <text x="40" y="104" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9AA7B4">A full Linux desktop in the browser &#8212; container-powered,</text>
-  <text x="40" y="122" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9AA7B4">one-command startup, built for browser-native development.</text>
+  <text x="40" y="104" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#7D8590">A full Linux desktop in the browser &#8212; container-powered,</text>
+  <text x="40" y="122" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#7D8590">one-command startup, built for browser-native development.</text>
 
   <g font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1">
     <circle cx="44" cy="150" r="3.5" fill="#4FD1FF"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
-    <text x="56" y="154" fill="#6E7A87">RUNTIME</text>
+    <text x="56" y="154" fill="#7D8590">RUNTIME</text>
     <text x="150" y="154" fill="#4FD1FF">CONTAINERIZED</text>
 
     <circle cx="44" cy="174" r="3.5" fill="#4FD1FF"><animate attributeName="opacity" values="1;0.3;1" dur="2.1s" begin="0.4s" repeatCount="indefinite"/></circle>
-    <text x="56" y="178" fill="#6E7A87">STARTUP</text>
+    <text x="56" y="178" fill="#7D8590">STARTUP</text>
     <text x="150" y="178" fill="#4FD1FF">ONE COMMAND</text>
   </g>
 </svg>

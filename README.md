@@ -11,10 +11,10 @@
 
 <br/>
 
-![Product Engineering](https://img.shields.io/badge/-PRODUCT%20ENGINEERING-0A0E14?style=flat-square)
-![Platform](https://img.shields.io/badge/-PLATFORM-0A0E14?style=flat-square)
-![DevOps](https://img.shields.io/badge/-DEVOPS-0A0E14?style=flat-square)
-![Systems Design](https://img.shields.io/badge/-SYSTEMS%20DESIGN-0A0E14?style=flat-square)
+![Product Engineering](https://img.shields.io/badge/-PRODUCT%20ENGINEERING-0D1117?style=flat-square)
+![Platform](https://img.shields.io/badge/-PLATFORM-0D1117?style=flat-square)
+![DevOps](https://img.shields.io/badge/-DEVOPS-0D1117?style=flat-square)
+![Systems Design](https://img.shields.io/badge/-SYSTEMS%20DESIGN-0D1117?style=flat-square)
 
 </div>
 
@@ -77,6 +77,10 @@ I care less about using the most sophisticated tool and more about picking the r
 <br/>
 <img src="https://skillicons.dev/icons?i=grafana,prometheus,elasticsearch,vscode,jest,vitest,cypress&theme=dark" alt="observability" />
 
+**Productivity & Collaboration**
+<br/>
+<img src="https://skillicons.dev/icons?i=notion,slack,jira,confluence&theme=dark" alt="productivity" />
+
 </td>
 </tr>
 </table>
@@ -99,13 +103,4 @@ I care less about using the most sophisticated tool and more about picking the r
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
-<div align="center">
-
-**Complexity is inevitable.**
-**Understanding it should not be.**
-
-<br/>
-
-![Profile views](https://komarev.com/ghpvc/?username=bhouvana&style=flat-square&color=0A0E14&label=SESSIONS)
-
-</div>
+<img src="assets/closing.svg" width="100%" alt="Complexity is inevitable. Understanding it should not be." />

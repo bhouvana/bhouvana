@@ -1,0 +1,40 @@
+<svg width="900" height="170" viewBox="0 0 900 170" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="scanGradClose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4FD1FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4FD1FF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#4FD1FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowClose" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="169" rx="10" fill="#0D1117" stroke="#30363D"/>
+
+  <g stroke="#4FD1FF" stroke-width="2" fill="none">
+    <path d="M16,40 L16,16 L40,16"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/></path>
+    <path d="M860,16 L884,16 L884,40"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="0.4s" repeatCount="indefinite"/></path>
+    <path d="M884,130 L884,154 L860,154"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="0.8s" repeatCount="indefinite"/></path>
+    <path d="M40,154 L16,154 L16,130"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.2s" begin="1.2s" repeatCount="indefinite"/></path>
+  </g>
+
+  <circle cx="846" cy="28" r="4" fill="#4FD1FF">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="836" y="32" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#7D8590">STATUS: SHIPPED</text>
+
+  <rect x="0" y="0" width="900" height="3" fill="url(#scanGradClose)">
+    <animateTransform attributeName="transform" type="translate" values="0,-10; 0,190; 0,-10" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="450" y="82" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="600" letter-spacing="2" fill="#E6EDF3" filter="url(#glowClose)">
+    COMPLEXITY IS INEVITABLE.
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="3.6s" repeatCount="indefinite"/>
+  </text>
+  <text x="450" y="122" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="600" letter-spacing="2" fill="#4FD1FF" filter="url(#glowClose)">
+    UNDERSTANDING IT SHOULD NOT BE.
+    <animate attributeName="opacity" values="1;0.65;1" dur="3.6s" begin="0.3s" repeatCount="indefinite"/>
+  </text>
+</svg>
