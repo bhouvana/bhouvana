@@ -48,40 +48,24 @@ I care less about using the most sophisticated tool and more about picking the r
 <tr>
 <td valign="top" width="50%">
 
-**Languages & Compute**
-<br/>
 <img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp,bash,powershell&theme=dark" alt="languages" />
-
-**Interface Systems**
-<br/>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=react,vite,nextjs,html,css,tailwind,redux,figma&theme=dark" alt="frontend" />
-
-**Service Architecture**
-<br/>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,postman&theme=dark" alt="backend" />
-
-**Data**
-<br/>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,sqlite&theme=dark" alt="data" />
 
 </td>
 <td valign="top" width="50%">
 
-**Platform & Infrastructure**
-<br/>
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,terraform,aws,azure,gcp&theme=dark" alt="platform" />
-
-**Delivery**
-<br/>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab,jenkins&theme=dark" alt="delivery" />
-
-**Observability & Testing**
-<br/>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=grafana,prometheus,elasticsearch,vscode,jest,vitest,cypress&theme=dark" alt="observability" />
-
-**Productivity & Collaboration**
-<br/>
-<img src="https://skillicons.dev/icons?i=notion,slack,jira,confluence&theme=dark" alt="productivity" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=notion,discord,gmail,obsidian&theme=dark" alt="productivity" />
 
 </td>
 </tr>
