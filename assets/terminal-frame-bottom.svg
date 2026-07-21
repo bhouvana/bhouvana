@@ -1,0 +1,11 @@
+<svg width="900" height="14" viewBox="0 0 900 14" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="bottomRound">
+      <path d="M0,0 V6 a8,8 0 0 0 8,8 H892 a8,8 0 0 0 8,-8 V0 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bottomRound)">
+    <rect x="0" y="0" width="900" height="14" fill="#0D1117"/>
+  </g>
+  <path d="M0.5,0 V6 a7.5,7.5 0 0 0 7.5,7.5 H892 a7.5,7.5 0 0 0 7.5,-7.5 V0" fill="none" stroke="#30363D"/>
+</svg>

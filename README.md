@@ -36,11 +36,13 @@ I care less about using the most sophisticated tool and more about picking the r
 
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> CURRENTLY FOCUSED ON
 
-<img src="assets/focus-radar.svg" width="100%" alt="Internal developer platforms, platform engineering and cloud infrastructure, systems design and architecture, developer experience, data products and analytics, computational models and simulations" />
+<img src="assets/focus-terminal.svg" width="100%" alt="Internal developer platforms, platform engineering and cloud infrastructure, systems design and architecture, developer experience, data products and analytics, computational models and simulations" />
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> TOOLKIT
+
+<img src="assets/terminal-frame-top.svg" width="100%" height="40" alt="" />
 
 <table>
 <tr>
@@ -85,21 +87,23 @@ I care less about using the most sophisticated tool and more about picking the r
 </tr>
 </table>
 
-<img src="assets/circuit.svg" width="100%" height="40" alt="" />
+<img src="assets/terminal-frame-bottom.svg" width="100%" height="14" alt="" />
+
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> FEATURED WORK
 
-<img src="assets/project-atlas.svg" width="100%" alt="Algorithm Atlas: interactive CS platform, 237 visualizations, 216 coding challenges, multi-language execution engine, AI-assisted debugging" />
+<img src="assets/project-atlas-terminal.svg" width="100%" alt="Algorithm Atlas: interactive CS platform, 237 visualizations, 216 coding challenges, multi-language execution engine, AI-assisted debugging" />
 
 <br/><br/>
 
-<img src="assets/project-novaos.svg" width="100%" alt="NovaOS: full Linux desktop in the browser, container-powered, one-command startup" />
+<img src="assets/project-novaos-terminal.svg" width="100%" alt="NovaOS: full Linux desktop in the browser, container-powered, one-command startup" />
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ### <img src="assets/dot.svg" width="14" height="14" valign="middle" alt="" /> PRINCIPLES
 
-<img src="assets/principles-boot.svg" width="100%" alt="Understand before abstracting. Build products, not features. Automate repeated complexity. Observe systems in production. Design around human decisions. Reduce cognitive overhead. Keep powerful systems understandable." />
+<img src="assets/principles-terminal.svg" width="100%" alt="Understand before abstracting. Build products, not features. Automate repeated complexity. Observe systems in production. Design around human decisions. Reduce cognitive overhead. Keep powerful systems understandable." />
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
